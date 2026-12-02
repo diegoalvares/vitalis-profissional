@@ -1,264 +1,143 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>VITALIS Personal | Sua melhor versão começa agora</title>
-
     <meta name="description" content="Treinamento personalizado e acompanhamento profissional para você alcançar seus objetivos.">
-
     <meta name="theme-color" content="#101010">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
 
     <!-- CABEÇALHO -->
     <header class="cabecalho">
-
         <div class="container navegacao">
+            <a href="#inicio" class="logo">VITALIS<span>.</span></a>
 
-            <a href="#inicio" class="logo">
-                VITALIS<span>.</span>
-            </a>
-
-            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+            <button
+                type="button"
+                class="menu-toggle"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
 
-            <nav class="menu">
+            <nav class="menu" id="menu-principal">
                 <a href="#inicio">Início</a>
                 <a href="#sobre">Sobre</a>
                 <a href="#planos">Planos</a>
                 <a href="#contato">Contato</a>
             </nav>
 
-            <a href="#contato" class="botao-cabecalho">
-                Começar agora <span>↗</span>
-            </a>
-
+            <a href="#contato" class="botao-cabecalho">Começar agora <span>↗</span></a>
         </div>
-
     </header>
 
     <main>
-
         <!-- HERO -->
         <section class="hero" id="inicio">
-
             <div class="hero-fundo"></div>
-
             <div class="container hero-conteudo">
-
                 <div class="hero-texto">
-
-                    <span class="etiqueta">
-                        <span class="ponto"></span>
-                        SEU PRÓXIMO NÍVEL COMEÇA AQUI
-                    </span>
-
-                    <h1>
-                        SEU CORPO.
-                        <span>SUA MELHOR</span>
-                        VERSÃO.
-                    </h1>
-
-                    <p>
-                        Treinamento personalizado, acompanhamento
-                        profissional e estratégias feitas para você
-                        alcançar seus objetivos.
-                    </p>
+                    <span class="etiqueta"><span class="ponto"></span> SEU PRÓXIMO NÍVEL COMEÇA AQUI</span>
+                    <h1>SEU CORPO.<span>SUA MELHOR</span>VERSÃO.</h1>
+                    <p>Treinamento personalizado, acompanhamento profissional e estratégias feitas para você alcançar seus objetivos.</p>
 
                     <div class="hero-acoes">
-
-                        <a href="#contato" class="botao-principal">
-                            QUERO COMEÇAR <span>↗</span>
-                        </a>
-
-                        <a href="#sobre" class="botao-secundario">
-                            Conheça o método
-                        </a>
-
+                        <a href="#contato" class="botao-principal">QUERO COMEÇAR <span>↗</span></a>
+                        <a href="#sobre" class="botao-secundario">Conheça o método</a>
                     </div>
 
                     <div class="hero-numeros">
-
-                        <div>
-                            <strong>100%</strong>
-                            <span>Personalizado</span>
-                        </div>
-
-                        <div>
-                            <strong>1:1</strong>
-                            <span>Acompanhamento</span>
-                        </div>
-
-                        <div>
-                            <strong>FOCO</strong>
-                            <span>Nos seus objetivos</span>
-                        </div>
-
+                        <div><strong>100%</strong><span>Personalizado</span></div>
+                        <div><strong>1:1</strong><span>Acompanhamento</span></div>
+                        <div><strong>FOCO</strong><span>Nos seus objetivos</span></div>
                     </div>
-
                 </div>
 
                 <div class="hero-imagem">
-                    <img
-                        src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200"
-                        alt="Academia moderna com equipamentos de musculação">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200" alt="Academia moderna com equipamentos de musculação">
                 </div>
-
             </div>
 
             <div class="hero-rodape">
-                <span>DISCIPLINA</span>
-                <span class="linha"></span>
-                <span>CONSTÂNCIA</span>
-                <span class="linha"></span>
+                <span>DISCIPLINA</span><span class="linha"></span>
+                <span>CONSTÂNCIA</span><span class="linha"></span>
                 <span>EVOLUÇÃO</span>
             </div>
-
         </section>
 
         <!-- SOBRE -->
         <section class="sobre secao" id="sobre">
-
             <div class="container sobre-conteudo">
-
                 <div class="sobre-imagem">
-                    <img
-                        src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=900"
-                        alt="Profissional realizando treinamento físico"
-                        loading="lazy">
-
-                    <div class="sobre-destaque">
-                        <strong>SEU FOCO.</strong>
-                        <span>Minha missão.</span>
-                    </div>
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=900" alt="Profissional realizando treinamento físico" loading="lazy">
+                    <div class="sobre-destaque"><strong>SEU FOCO.</strong><span>Minha missão.</span></div>
                 </div>
 
                 <div class="sobre-texto">
-
                     <span class="subtitulo">MUITO ALÉM DO TREINO</span>
-
-                    <h2>
-                        RESULTADOS
-                        <span>COMEÇAM COM</span>
-                        COMPROMISSO.
-                    </h2>
-
-                    <p>
-                        Cada pessoa tem uma história, um ritmo e um objetivo.
-                        Por isso, acredito que o treinamento precisa respeitar
-                        sua individualidade e acompanhar sua evolução.
-                    </p>
-
-                    <p>
-                        Meu trabalho é oferecer orientação, estratégia e
-                        acompanhamento para que você treine com segurança,
-                        confiança e propósito.
-                    </p>
-
-                    <a href="#planos" class="botao-principal">
-                        CONHEÇA OS PLANOS <span>↗</span>
-                    </a>
-
+                    <h2>RESULTADOS<span>COMEÇAM COM</span>COMPROMISSO.</h2>
+                    <p>Cada pessoa tem uma história, um ritmo e um objetivo. Por isso, acredito que o treinamento precisa respeitar sua individualidade e acompanhar sua evolução.</p>
+                    <p>Meu trabalho é oferecer orientação, estratégia e acompanhamento para que você treine com segurança, confiança e propósito.</p>
+                    <a href="#planos" class="botao-principal">CONHEÇA OS PLANOS <span>↗</span></a>
                 </div>
-
             </div>
-
         </section>
 
         <!-- PLANOS -->
         <section class="planos secao" id="planos">
-
             <div class="container">
-
                 <div class="section-heading">
-
                     <span class="subtitulo">ESCOLHA SUA EVOLUÇÃO</span>
-
-                    <h2>
-                        PLANOS FEITOS
-                        <span>PARA VOCÊ.</span>
-                    </h2>
-
-                    <p>
-                        Encontre o acompanhamento ideal para seus objetivos.
-                    </p>
-
+                    <h2>PLANOS FEITOS<span>PARA VOCÊ.</span></h2>
+                    <p>Encontre o acompanhamento ideal para seus objetivos.</p>
                 </div>
 
                 <div class="planos-grid">
-
                     <article class="plano-card">
-
                         <span class="plano-nome">ESSENCIAL</span>
-
                         <h3>Treino personalizado</h3>
-
-                        <p class="plano-descricao">
-                            Para quem deseja começar a treinar com orientação.
-                        </p>
-
+                        <p class="plano-descricao">Para quem deseja começar a treinar com orientação.</p>
+                        <div class="plano-preco"><strong>R$ 99,90</strong><span>/ mês</span></div>
                         <ul>
                             <li>✓ Avaliação inicial</li>
                             <li>✓ Ficha de treino personalizada</li>
                             <li>✓ Orientações de execução</li>
                         </ul>
-
-                        <a href="#contato" class="botao-plano">
-                            TENHO INTERESSE ↗
-                        </a>
-
+                        <a href="#contato" class="botao-plano">TENHO INTERESSE ↗</a>
                     </article>
 
                     <article class="plano-card plano-destaque">
-
                         <span class="plano-etiqueta">MAIS PROCURADO</span>
-
                         <span class="plano-nome">EVOLUÇÃO</span>
-
                         <h3>Acompanhamento completo</h3>
-
-                        <p class="plano-descricao">
-                            Para quem busca consistência e evolução contínua.
-                        </p>
-
+                        <p class="plano-descricao">Para quem busca consistência e evolução contínua.</p>
+                        <div class="plano-preco"><strong>R$ 149,90</strong><span>/ mês</span></div>
                         <ul>
                             <li>✓ Avaliação inicial</li>
                             <li>✓ Treino personalizado</li>
                             <li>✓ Acompanhamento periódico</li>
                             <li>✓ Ajustes conforme evolução</li>
                         </ul>
-
-                        <a href="#contato" class="botao-plano">
-                            TENHO INTERESSE ↗
-                        </a>
-
+                        <a href="#contato" class="botao-plano">TENHO INTERESSE ↗</a>
                     </article>
 
                     <article class="plano-card">
-
                         <span class="plano-nome">PERFORMANCE</span>
-
                         <h3>Experiência premium</h3>
-
-                        <p class="plano-descricao">
-                            Para quem deseja um acompanhamento mais próximo.
-                        </p>
-
+                        <p class="plano-descricao">Para quem deseja um acompanhamento mais próximo.</p>
+                        <div class="plano-preco"><strong>R$ 229,90</strong><span>/ mês</span></div>
                         <ul>
                             <li>✓ Avaliação inicial</li>
                             <li>✓ Treino personalizado</li>
@@ -266,238 +145,101 @@
                             <li>✓ Monitoramento de resultados</li>
                             <li>✓ Suporte prioritário</li>
                         </ul>
-
-                        <a href="#contato" class="botao-plano">
-                            TENHO INTERESSE ↗
-                        </a>
-
+                        <a href="#contato" class="botao-plano">TENHO INTERESSE ↗</a>
                     </article>
-
                 </div>
-
+                <p class="aviso-precos">Valores fictícios utilizados apenas para demonstração do projeto.</p>
             </div>
-
         </section>
 
         <!-- DIFERENCIAIS -->
         <section class="diferenciais secao">
-
             <div class="container">
-
                 <div class="section-heading">
-
                     <span class="subtitulo">POR QUE TREINAR COMIGO?</span>
-
-                    <h2>
-                        SUA EVOLUÇÃO
-                        <span>É A PRIORIDADE.</span>
-                    </h2>
-
-                    <p>
-                        Um acompanhamento pensado para respeitar seu ritmo
-                        e aproximar você dos seus objetivos.
-                    </p>
-
+                    <h2>SUA EVOLUÇÃO<span>É A PRIORIDADE.</span></h2>
+                    <p>Um acompanhamento pensado para respeitar seu ritmo e aproximar você dos seus objetivos.</p>
                 </div>
 
                 <div class="diferenciais-grid">
-
                     <article class="diferencial-card">
-                        <span class="diferencial-numero">01</span>
-                        <div class="diferencial-icone">✳</div>
+                        <span class="diferencial-numero">01</span><div class="diferencial-icone">✳</div>
                         <h3>Treino individualizado</h3>
-                        <p>
-                            Exercícios planejados de acordo com seus objetivos
-                            e seu nível de condicionamento.
-                        </p>
+                        <p>Exercícios planejados de acordo com seus objetivos e seu nível de condicionamento.</p>
                     </article>
-
                     <article class="diferencial-card">
-                        <span class="diferencial-numero">02</span>
-                        <div class="diferencial-icone">◎</div>
+                        <span class="diferencial-numero">02</span><div class="diferencial-icone">◎</div>
                         <h3>Acompanhamento próximo</h3>
-                        <p>
-                            Orientação durante sua jornada para manter
-                            a consistência e corrigir o percurso.
-                        </p>
+                        <p>Orientação durante sua jornada para manter a consistência e corrigir o percurso.</p>
                     </article>
-
                     <article class="diferencial-card">
-                        <span class="diferencial-numero">03</span>
-                        <div class="diferencial-icone">↗</div>
+                        <span class="diferencial-numero">03</span><div class="diferencial-icone">↗</div>
                         <h3>Evolução planejada</h3>
-                        <p>
-                            Ajustes nos treinos conforme seu desempenho
-                            e suas necessidades.
-                        </p>
+                        <p>Ajustes nos treinos conforme seu desempenho e suas necessidades.</p>
                     </article>
-
                     <article class="diferencial-card">
-                        <span class="diferencial-numero">04</span>
-                        <div class="diferencial-icone">✦</div>
+                        <span class="diferencial-numero">04</span><div class="diferencial-icone">✦</div>
                         <h3>Foco nos seus objetivos</h3>
-                        <p>
-                            Um planejamento que considera suas metas,
-                            sua rotina e suas possibilidades.
-                        </p>
+                        <p>Um planejamento que considera suas metas, sua rotina e suas possibilidades.</p>
                     </article>
-
                 </div>
-
             </div>
-
         </section>
 
         <!-- DEPOIMENTOS -->
         <section class="depoimentos secao">
-
             <div class="container">
-
                 <div class="section-heading">
-
                     <span class="subtitulo">HISTÓRIAS DE EVOLUÇÃO</span>
-
-                    <h2>
-                        CADA CONQUISTA
-                        <span>COMEÇA COM UMA DECISÃO.</span>
-                    </h2>
-
-                    <p>
-                        O acompanhamento certo faz diferença na jornada.
-                    </p>
-
+                    <h2>CADA CONQUISTA<span>COMEÇA COM UMA DECISÃO.</span></h2>
+                    <p>O acompanhamento certo faz diferença na jornada.</p>
                 </div>
 
                 <div class="depoimentos-grid">
-
                     <article class="depoimento-card">
-
                         <div class="depoimento-estrelas">★★★★★</div>
-
-                        <p>
-                            "O planejamento me ajudou a criar uma rotina
-                            de treinos e ter mais disciplina no dia a dia."
-                        </p>
-
-                        <div class="depoimento-autor">
-                            <div class="autor-avatar">M</div>
-                            <div>
-                                <strong>Mariana Costa</strong>
-                                <span>Aluna demonstrativa</span>
-                            </div>
-                        </div>
-
+                        <p>"O planejamento me ajudou a criar uma rotina de treinos e ter mais disciplina no dia a dia."</p>
+                        <div class="depoimento-autor"><div class="autor-avatar">M</div><div><strong>Mariana Costa</strong><span>Aluna demonstrativa</span></div></div>
                     </article>
-
                     <article class="depoimento-card">
-
                         <div class="depoimento-estrelas">★★★★★</div>
-
-                        <p>
-                            "Ter um treino pensado para minha realidade
-                            mudou completamente minha experiência na academia."
-                        </p>
-
-                        <div class="depoimento-autor">
-                            <div class="autor-avatar">R</div>
-                            <div>
-                                <strong>Rafael Mendes</strong>
-                                <span>Aluno demonstrativo</span>
-                            </div>
-                        </div>
-
+                        <p>"Ter um treino pensado para minha realidade mudou completamente minha experiência na academia."</p>
+                        <div class="depoimento-autor"><div class="autor-avatar">R</div><div><strong>Rafael Mendes</strong><span>Aluno demonstrativo</span></div></div>
                     </article>
-
                     <article class="depoimento-card">
-
                         <div class="depoimento-estrelas">★★★★★</div>
-
-                        <p>
-                            "A orientação e o acompanhamento me deram
-                            mais confiança para continuar evoluindo."
-                        </p>
-
-                        <div class="depoimento-autor">
-                            <div class="autor-avatar">J</div>
-                            <div>
-                                <strong>Juliana Alves</strong>
-                                <span>Aluna demonstrativa</span>
-                            </div>
-                        </div>
-
+                        <p>"A orientação e o acompanhamento me deram mais confiança para continuar evoluindo."</p>
+                        <div class="depoimento-autor"><div class="autor-avatar">J</div><div><strong>Juliana Alves</strong><span>Aluna demonstrativa</span></div></div>
                     </article>
-
                 </div>
-
-                <p class="aviso-depoimentos">
-                    Depoimentos fictícios utilizados exclusivamente para demonstração.
-                </p>
-
+                <p class="aviso-depoimentos">Depoimentos fictícios utilizados exclusivamente para demonstração.</p>
             </div>
-
         </section>
 
         <!-- CONTATO -->
         <section class="contato secao" id="contato">
-
             <div class="container contato-conteudo">
-
                 <span class="subtitulo">CHEGOU A SUA HORA</span>
-
-                <h2>
-                    SUA PRÓXIMA
-                    <span>VERSÃO COMEÇA AGORA.</span>
-                </h2>
-
-                <p>
-                    Dê o primeiro passo para uma rotina mais ativa.
-                    Entre em contato e vamos conversar sobre seus objetivos.
-                </p>
-
-                <a href="https://wa.me/5581999999999"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="botao-principal">
-                    QUERO COMEÇAR MINHA EVOLUÇÃO ↗
-                </a>
-
-                <span class="contato-legenda">
-                    Atendimento personalizado • Treinamento com propósito
-                </span>
-
+                <h2>SUA PRÓXIMA<span>VERSÃO COMEÇA AGORA.</span></h2>
+                <p>Dê o primeiro passo para uma rotina mais ativa. Entre em contato e vamos conversar sobre seus objetivos.</p>
+                <a href="https://wa.me/5581979122333" target="_blank" rel="noopener noreferrer" class="botao-principal">QUERO COMEÇAR MINHA EVOLUÇÃO ↗</a>
+                <span class="contato-legenda">Atendimento personalizado • Treinamento com propósito</span>
             </div>
-
         </section>
-
     </main>
 
     <!-- RODAPÉ -->
     <footer class="rodape">
-
         <div class="container rodape-conteudo">
-
-            <a href="#inicio" class="logo">
-                VITALIS<span>.</span>
-            </a>
-
-            <p>
-                Transformando objetivos em movimento.
-            </p>
-
-            <a href="#inicio" class="voltar-topo">
-                VOLTAR AO TOPO ↑
-            </a>
-
+            <a href="#inicio" class="logo">VITALIS<span>.</span></a>
+            <p>Transformando objetivos em movimento.</p>
+            <a href="#inicio" class="voltar-topo">VOLTAR AO TOPO ↑</a>
         </div>
-
         <div class="container rodape-final">
             <p>© <span id="ano"></span> VITALIS Personal. Todos os direitos reservados.</p>
             <span>FEITO PARA EVOLUIR.</span>
         </div>
-
     </footer>
-
-    <script src="script.js"></script>
 
 </body>
 </html>
